@@ -14,8 +14,8 @@ It allows users to:
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/charting-dashboard.git
-cd charting-dashboard
+git clone https://github.com/robinm46/custom-tv-chart.git
+cd tv-chart
 
 2. Install dependencies
 npm install
