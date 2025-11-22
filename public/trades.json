@@ -1,0 +1,41 @@
+[
+    {
+        "id": "trade_001",
+        "direction": "long",
+        "entry_index": 6500,
+        "exit_index": 6550,
+        "entry_price": 26950.0,
+        "exit_price": 27020.0,
+        "entry_epoch": 1696509000,
+        "exit_epoch": 1696512000,
+        "timeframe": "1m",
+        "pnl": 70.0,
+        "confidence": 0.85
+    },
+    {
+        "id": "trade_002",
+        "direction": "short",
+        "entry_index": 7600,
+        "exit_index": 7620,
+        "entry_price": 27100.0,
+        "exit_price": 27050.0,
+        "entry_epoch": 1696575000,
+        "exit_epoch": 1696576200,
+        "timeframe": "1m",
+        "pnl": 50.0,
+        "confidence": 0.78
+    },
+    {
+        "id": "trade_003",
+        "direction": "long",
+        "entry_index": 12650,
+        "exit_index": 12700,
+        "entry_price": 26800.0,
+        "exit_price": 26880.0,
+        "entry_epoch": 1696878000,
+        "exit_epoch": 1696881000,
+        "timeframe": "1m",
+        "pnl": 80.0,
+        "confidence": 0.92
+    }
+]
